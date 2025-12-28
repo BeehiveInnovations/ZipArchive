@@ -37,6 +37,7 @@ let package = Package(
                 .linkedLibrary("z"),
                 .linkedLibrary("iconv"),
                 .linkedFramework("Security"),
+                .unsafeFlags(["-fprofile-instr-generate"]),
             ]
         )
     ]
